@@ -2,7 +2,7 @@ Professor,University,Country,Ranking,Subject,Email?,Responed?,Fund,Dead line,Pri
 Davide Dardari,University of Bologna,Italy,,Wireless communication and localization,☑,N,P ~1700,,6.0,https://openalex.org/A5043546527,,YES,YES,FPGA & Edge AI,Pietro Manzoni,An evaluation methodology to determine the actual limitations of a TinyML-based solution (2023)
 Carlo Alberto Boano,Graz University of Technology,Austria,,"IoT, Wireless Sensor Networks",☑,Y!,??,,7.0,https://openalex.org/A5048811541,carloalberto.boano@gmail.com,YES,YES,FPGA & Edge AI,Christian Steger,TPDNet: A Tiny Pupil Detection Neural Network for Embedded Machine Learning Processor Arm Ethos-U55 (2024)
 Ismail Guvenc,North Carolina State University,The US,,"5G, Localization",☐,,,,5.0,https://openalex.org/A5100624451,,YES,YES,FPGA & Edge AI,Xipeng Shen,Space-Efficient TREC for Enabling Deep Learning on Microcontrollers (2023)
-,Radbound University,NL,,"Neuroscience, AI and Medicine Exploring Neural Mechanisms of Movement",☑,Y,"€ 3,059 - € 3,881",2025-10-15 00:00:00,7.0,,,YES,YES,,,
+,Radbound University,NL,,"Neuroscience, AI and Medicine Exploring Neural Mechanisms of Movement",☑,Y,"€ 3,059 - € 3,881",2025-10-15,7.0,,,YES,YES,,,
 Klaus Witrisal, Graz University of Technology,Austria,,Wireless CommunicationsSignal ProcessingChannel ModelingRadio Localization and Sensing,☐,,3000,,6.0,https://openalex.org/A5048811541,,YES,YES,FPGA & Edge AI,Christian Steger,TPDNet: A Tiny Pupil Detection Neural Network for Embedded Machine Learning Processor Arm Ethos-U55 (2024)
 Olga Saukh, Graz University of Technology,Austria,,embedded intelligencemachine learningdeep learningsensingedge AI,☐,,,,6.0,,,YES,YES,,,
 Rajesh Balan,Singapore Management University,Singapore,,"GPS, Software",☐,,,,6.0,,rajesh@smu.edu.sg,YES,YES,,,
@@ -373,11 +373,11 @@ Mingzhe Chen,North Carolina State University,,,Complex-Valued Neural-Network-Bas
 ,Harbin Engineering University,China,,,,,,,,https://openalex.org/A5078448348,,YES,YES,Localization,Xiaoyan Huang,Research on the principle and positioning accuracy of ultra-wideband indoor positioning algorithm (2023)
 ,University of Modena and Reggio Emilia,Italy,,,,,,,,https://openalex.org/A5040483117,,YES,YES,Localization,Miguel Afonso Sellitto,Indoor Positioning Systems in Logistics: A Review (2024)
 ,University of Parma,Italy,,,,,,,,https://openalex.org/A5068540890,,YES,YES,Localization,Eleonora Bottani,"Low-Cost UWB Based Real-Time Locating System: Development, Lab Test, Industrial Implementation and Economic Assessment (2023)"
-,Universidade Federal do Rio Grande do Norte,Brazil,,,,,,,,https://ufrn.br,,NO,NO,,,
-,Tokyo University of Science,Japan,,,,,,,,https://www.tus.ac.jp/en/,,NO,NO,,,
-,Universiti Teknologi MARA System,Malaysia,,,,,,,,https://www.uitm.edu.my,,NO,NO,,,
-,Qingdao University,China,,,,,,,,https://www.qdu.edu.cn,,NO,NO,,,
-,University of Baghdad,Iraq,,,,,,,,https://uobaghdad.edu.iq,,NO,NO,,,
+,Universidade Federal do Rio Grande do Norte,Brazil,,,,,,,,https://openalex.org/A5025711863,,YES,YES,Localization,Tadeu Nagashima Ferreira,Analysis and Design of an Ultra-Wideband Polarization Converter Based on Anisotropic Metasurface (2023)
+,Tokyo University of Science,Japan,,,,,,,,https://openalex.org/A5085192467,,YES,YES,Localization,Won–Joo Hwang,Hybrid Quantum Convolutional Neural Networks for UWB Signal Classification (2023)
+,Universiti Teknologi MARA System,Malaysia,,,,,,,,https://openalex.org/A5005069664,,YES,YES,Localization,Hendy Fitrian Suhandri,Integration of the Velodyne LiDAR Sensor and Pixhawk for Indoor 3D Mapping (2024)
+,Qingdao University,China,,,,,,,,https://openalex.org/A5089044666,,YES,YES,Localization,Zhongsen Sun,An Indoor Uwb Position Measurement Method Based on Archimedes Optimization Algorithm (Aoa) (2024)
+,University of Baghdad,Iraq,,,,,,,,https://openalex.org/A5054045816,,YES,YES,Localization,Talib Abidzaid Al-Sharify,Improving the Accuracy of Rss-Based Signal Localization in Wireless Indoor Positioning Systems Using Adaptive Filtering Methods (2025)
 ,Kumamoto University,Japan,,,,,,,,https://www.kumamoto-u.ac.jp,,NO,NO,,,
 ,Northwest A&F University,China,,,,,,,,https://www.nwsuaf.edu.cn,,NO,NO,,,
 ,Southern University of Science and Technology,China,,,,,,,,https://sustech.edu.cn,,NO,NO,,,
