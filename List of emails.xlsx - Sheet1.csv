@@ -388,11 +388,11 @@ Mingzhe Chen,North Carolina State University,,,Complex-Valued Neural-Network-Bas
 ,Technische Universität Braunschweig,Germany,,,,,,,,https://openalex.org/A5070428847,,YES,YES,Localization,Lars Christian Wolf,Integrating Ultra-Wideband Technology Into V2X Systems for Enhanced Traffic Safety (2026)
 ,Bielefeld University,Germany,,,,,,,,https://openalex.org/A5043372144,,YES,YES,Localization,Ulrich Rückert,Bidirectional UWB Localization: A Review on an Elastic Positioning Scheme for GNSS-Deprived Zones (2023)
 ,Zhejiang University of Technology,China,,,,,,,,https://openalex.org/A5045289394,,YES,YES,Localization,Zhen Cheng,Real-Time Indoor Positioning Based on BLE Beacons and Pedestrian Dead Reckoning for Smartphones (2023)
-,TU Dortmund University,Germany,,,,,,,,https://www.tu-dortmund.de/en/,,NO,NO,,,
-,Tokyo Medical and Dental University,Japan,,,,,,,,https://www.tmd.ac.jp/,,NO,NO,,,
-,Ningbo University,China,,,,,,,,https://www.nbu.edu.cn,,NO,NO,,,
-,Kunming University of Science and Technology,China,,,,,,,,http://english.kmust.edu.cn/,,NO,NO,,,
-,AGH University of Krakow,Poland,,,,,,,,https://www.agh.edu.pl,,NO,NO,,,
+,TU Dortmund University,Germany,,,,,,,,https://openalex.org/A5032845767,,YES,YES,Localization,Ruediger Kays,Achieving Sub-meter Accuracy for 5G Localization at FR1 Bandwidth Limitations (2023)
+,Tokyo Medical and Dental University,Japan,,,,,,,,https://openalex.org/A5088352042,,YES,YES,Localization,Sakiko Fukui,Feasibility of Monitoring Heart and Respiratory Rates Using Nonwearable Devices and Consistency of the Measured Parameters: Pilot Feasibility Study (2024)
+,Ningbo University,China,,,,,,,,https://openalex.org/A5109063207,,YES,YES,Localization,Hing Cheung So,Indoor Localization and Synchronization Using Dual RIS in Multipath Environments (2025)
+,Kunming University of Science and Technology,China,,,,,,,,https://openalex.org/A5033954717,,YES,YES,Localization,Weixing Xue,Fusion localization method for tunnel intelligent vehicles based on Infrared Images/UWB/IMU (2026)
+,AGH University of Krakow,Poland,,,,,,,,https://openalex.org/A5031919351,,YES,YES,Localization,Mikołaj Leszczuk,Multimodal Image-Based Indoor Localization with Machine Learning—A Systematic Review (2024)
 ,Western Sydney University,Australia,,,,,,,,https://www.westernsydney.edu.au/,,NO,NO,,,
 ,National Technical University of Athens,Greece,,,,,,,,https://www.ntua.gr,,NO,NO,,,
 ,Gazi University,Türkiye,,,,,,,,https://gazi.edu.tr/,,NO,NO,,,
