@@ -2,7 +2,7 @@ Professor,University,Country,Ranking,Subject,Email?,Responed?,Fund,Dead line,Pri
 Davide Dardari,University of Bologna,Italy,,Wireless communication and localization,☑,N,P ~1700,,6.0,https://openalex.org/A5043546527,,YES,YES,FPGA & Edge AI,Pietro Manzoni,An evaluation methodology to determine the actual limitations of a TinyML-based solution (2023)
 Carlo Alberto Boano,Graz University of Technology,Austria,,"IoT, Wireless Sensor Networks",☑,Y!,??,,7.0,https://openalex.org/A5048811541,carloalberto.boano@gmail.com,YES,YES,FPGA & Edge AI,Christian Steger,TPDNet: A Tiny Pupil Detection Neural Network for Embedded Machine Learning Processor Arm Ethos-U55 (2024)
 Ismail Guvenc,North Carolina State University,The US,,"5G, Localization",☐,,,,5.0,https://openalex.org/A5100624451,,YES,YES,FPGA & Edge AI,Xipeng Shen,Space-Efficient TREC for Enabling Deep Learning on Microcontrollers (2023)
-,Radbound University,NL,,"Neuroscience, AI and Medicine Exploring Neural Mechanisms of Movement",☑,Y,"€ 3,059 - € 3,881",2025-10-15 00:00:00,7.0,,,YES,YES,,,
+,Radbound University,NL,,"Neuroscience, AI and Medicine Exploring Neural Mechanisms of Movement",☑,Y,"€ 3,059 - € 3,881",2025-10-15,7.0,,,YES,YES,,,
 Klaus Witrisal, Graz University of Technology,Austria,,Wireless CommunicationsSignal ProcessingChannel ModelingRadio Localization and Sensing,☐,,3000,,6.0,https://openalex.org/A5048811541,,YES,YES,FPGA & Edge AI,Christian Steger,TPDNet: A Tiny Pupil Detection Neural Network for Embedded Machine Learning Processor Arm Ethos-U55 (2024)
 Olga Saukh, Graz University of Technology,Austria,,embedded intelligencemachine learningdeep learningsensingedge AI,☐,,,,6.0,,,YES,YES,,,
 Rajesh Balan,Singapore Management University,Singapore,,"GPS, Software",☐,,,,6.0,,rajesh@smu.edu.sg,YES,YES,,,
@@ -403,11 +403,11 @@ Mingzhe Chen,North Carolina State University,,,Complex-Valued Neural-Network-Bas
 ,University of Electronic Science and Technology of China,China,,,,,,,,https://openalex.org/A5101989539,,YES,YES,Localization,Gang Feng,An Adapted Mean Teacher Model for Semi-supervised Indoor Positioning using Channel Impulse Response (2023)
 ,Université de Lille,France,,,,,,,,https://openalex.org/A5050947509,,YES,YES,Localization,Kamel Haddadi,Combined Pulse Data Transmission and Indoor Localization Using 60-GHz-UWB MMIC Technology (2023)
 ,Korea Advanced Institute of Science and Technology,South Korea,,,,,,,,https://openalex.org/A5059521863,,YES,YES,Localization,Hyun Myung,DUAL-Fusion: A Deep UWB-IMU Adaptive Learning Framework for Robust Indoor Positioning (2026)
-,University of Science and Technology Beijing,China,,,,,,,,https://www.ustb.edu.cn,,NO,NO,,,
-,Hong Kong University of Science and Technology,Hong Kong,,,,,,,,https://hkust.edu.hk,,NO,NO,,,
-,Nanjing University of Aeronautics and Astronautics,China,,,,,,,,https://www.nuaa.edu.cn,,NO,NO,,,
-,Nanjing University of Science and Technology,China,,,,,,,,https://www.njust.edu.cn,,NO,NO,,,
-,Beijing University of Posts and Telecommunications,China,,,,,,,,https://www.bupt.edu.cn,,NO,NO,,,
+,University of Science and Technology Beijing,China,,,,,,,,https://openalex.org/A5012351801,,YES,YES,Localization,Ke Shi,Few-Shot Learning for WiFi Fingerprinting Indoor Positioning (2023)
+,Hong Kong University of Science and Technology,Hong Kong,,,,,,,,https://openalex.org/A5079052203,,YES,YES,Localization,Khaled B. Letaief,NM-LUD: A NLOS Mitigation Method with Low-cost UWB Devices for Indoor Positioning (2023)
+,Nanjing University of Aeronautics and Astronautics,China,,,,,,,,https://openalex.org/A5104260041,,YES,YES,Localization,Yunqi Li,The reliability and robustness of applying different indoor navigation approaches in robots and UAVs (2024)
+,Nanjing University of Science and Technology,China,,,,,,,,https://openalex.org/A5087578136,,YES,YES,Localization,XM. Wang,MVO: A Magneto-Visual Odometry System for Indoor Positioning (2026)
+,Beijing University of Posts and Telecommunications,China,,,,,,,,https://openalex.org/A5100644814,,YES,YES,Localization,Ying Liu,DUST: Discrete Unit Sequence Transformer for Ultrawideband Non-Line-of-Sight Identification (2026)
 ,China University of Mining and Technology,China,,,,,,,,https://www.cumt.edu.cn,,NO,NO,,,
 ,East China University of Science and Technology,China,,,,,,,,https://www2.ecust.edu.cn/_t41/main.htm,,NO,NO,,,
 ,University of Graz,Austria,,,,,,,,https://www.uni-graz.at/en/,,NO,NO,,,
