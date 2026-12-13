@@ -2,7 +2,7 @@ Professor,University,Country,Ranking,Subject,Email?,Responed?,Fund,Dead line,Pri
 Davide Dardari,University of Bologna,Italy,,Wireless communication and localization,☑,N,P ~1700,,6.0,https://openalex.org/A5043546527,,YES,YES,FPGA & Edge AI,Pietro Manzoni,An evaluation methodology to determine the actual limitations of a TinyML-based solution (2023)
 Carlo Alberto Boano,Graz University of Technology,Austria,,"IoT, Wireless Sensor Networks",☑,Y!,??,,7.0,https://openalex.org/A5048811541,carloalberto.boano@gmail.com,YES,YES,FPGA & Edge AI,Christian Steger,TPDNet: A Tiny Pupil Detection Neural Network for Embedded Machine Learning Processor Arm Ethos-U55 (2024)
 Ismail Guvenc,North Carolina State University,The US,,"5G, Localization",☐,,,,5.0,https://openalex.org/A5100624451,,YES,YES,FPGA & Edge AI,Xipeng Shen,Space-Efficient TREC for Enabling Deep Learning on Microcontrollers (2023)
-,Radbound University,NL,,"Neuroscience, AI and Medicine Exploring Neural Mechanisms of Movement",☑,Y,"€ 3,059 - € 3,881",2025-10-15 00:00:00,7.0,,,YES,YES,,,
+,Radbound University,NL,,"Neuroscience, AI and Medicine Exploring Neural Mechanisms of Movement",☑,Y,"€ 3,059 - € 3,881",2025-10-15,7.0,,,YES,YES,,,
 Klaus Witrisal, Graz University of Technology,Austria,,Wireless CommunicationsSignal ProcessingChannel ModelingRadio Localization and Sensing,☐,,3000,,6.0,https://openalex.org/A5048811541,,YES,YES,FPGA & Edge AI,Christian Steger,TPDNet: A Tiny Pupil Detection Neural Network for Embedded Machine Learning Processor Arm Ethos-U55 (2024)
 Olga Saukh, Graz University of Technology,Austria,,embedded intelligencemachine learningdeep learningsensingedge AI,☐,,,,6.0,,,YES,YES,,,
 Rajesh Balan,Singapore Management University,Singapore,,"GPS, Software",☐,,,,6.0,,rajesh@smu.edu.sg,YES,YES,,,
@@ -438,11 +438,11 @@ Mingzhe Chen,North Carolina State University,,,Complex-Valued Neural-Network-Bas
 ,Nagasaki University,Japan,,,,,,,,https://openalex.org/A5103393489,,YES,YES,Localization,Toshifumi Moriyama,Noncontact Monitoring of Respiration and Heartbeat Based on Two-Wave Model Using a Millimeter-Wave MIMO FM-CW Radar (2024)
 ,Chang Gung University,Taiwan,,,,,,,,https://openalex.org/A5102646247,,YES,YES,Localization,Yi-Shun Lu,A High-Precision UWB-Based Indoor Positioning System Using Time-of-Arrival and Intersection Midpoint Algorithm (2025)
 ,University of Messina,Italy,,,,,,,,https://openalex.org/A5055114559,,YES,YES,Localization,Antonino Galletta,Adaptive Filtering Algorithm for Wi-Fi FTM Distance Measurements (2025)
-,University of Salerno,Italy,,,,,,,,https://web.unisa.it,,NO,NO,,,
-,University of Szeged,Hungary,,,,,,,,https://u-szeged.hu/,,NO,NO,,,
-,University of Jyväskylä,Finland,,,,,,,,https://www.jyu.fi,,NO,NO,,,
-,University of South Australia,Australia,,,,,,,,https://www.unisa.edu.au/,,NO,NO,,,
-,Air Force Medical University,China,,,,,,,,https://www.fmmu.edu.cn/,,NO,NO,,,
+,University of Salerno,Italy,,,,,,,,https://openalex.org/A5077842218,,YES,YES,Localization,Vincenzo Paciello,BLE-Based Indoor Localization: Analysis of Some Solutions for Performance Improvement (2024)
+,University of Szeged,Hungary,,,,,,,,https://openalex.org/A5057735997,,YES,YES,Localization,Peter Šarčević,Fingerprinting-Based Indoor Positioning Using Data Fusion of Different Radiocommunication-Based Technologies (2023)
+,University of Jyväskylä,Finland,,,,,,,,https://openalex.org/A5000382393,,YES,YES,Localization,Henri Hämäläinen,Pelaajien paikannus jääkiekkokaukalossa (2026)
+,University of South Australia,Australia,,,,,,,,https://openalex.org/A5031187582,,YES,YES,Localization,Numan Khan,RTLS-Enabled Bidirectional Alert System for Proximity Risk Mitigation in Tunnel Environments (2025)
+,Air Force Medical University,China,,,,,,,,https://openalex.org/A5071397872,,YES,YES,Localization,Chenxiao Kou,Wall-Parameters Dependent Sparse MIMO Array Design for Ultra-Wideband TWRI (2023)
 ,The Open University,United Kingdom,,,,,,,,https://www.open.ac.uk,,NO,NO,,,
 ,Beijing University of Chemical Technology,China,,,,,,,,https://www.buct.edu.cn,,NO,NO,,,
 ,Taras Shevchenko National University of Kyiv,Ukraine,,,,,,,,https://knu.ua,,NO,NO,,,
