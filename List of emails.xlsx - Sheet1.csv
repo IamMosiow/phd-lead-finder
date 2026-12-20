@@ -2,7 +2,7 @@ Professor,University,Country,Ranking,Subject,Email?,Responed?,Fund,Dead line,Pri
 Davide Dardari,University of Bologna,Italy,,Wireless communication and localization,☑,N,P ~1700,,6.0,https://openalex.org/A5043546527,,YES,YES,FPGA & Edge AI,Pietro Manzoni,An evaluation methodology to determine the actual limitations of a TinyML-based solution (2023)
 Carlo Alberto Boano,Graz University of Technology,Austria,,"IoT, Wireless Sensor Networks",☑,Y!,??,,7.0,https://openalex.org/A5048811541,carloalberto.boano@gmail.com,YES,YES,FPGA & Edge AI,Christian Steger,TPDNet: A Tiny Pupil Detection Neural Network for Embedded Machine Learning Processor Arm Ethos-U55 (2024)
 Ismail Guvenc,North Carolina State University,The US,,"5G, Localization",☐,,,,5.0,https://openalex.org/A5100624451,,YES,YES,FPGA & Edge AI,Xipeng Shen,Space-Efficient TREC for Enabling Deep Learning on Microcontrollers (2023)
-,Radbound University,NL,,"Neuroscience, AI and Medicine Exploring Neural Mechanisms of Movement",☑,Y,"€ 3,059 - € 3,881",2025-10-15 00:00:00,7.0,,,YES,YES,,,
+,Radbound University,NL,,"Neuroscience, AI and Medicine Exploring Neural Mechanisms of Movement",☑,Y,"€ 3,059 - € 3,881",2025-10-15,7.0,,,YES,YES,,,
 Klaus Witrisal, Graz University of Technology,Austria,,Wireless CommunicationsSignal ProcessingChannel ModelingRadio Localization and Sensing,☐,,3000,,6.0,https://openalex.org/A5048811541,,YES,YES,FPGA & Edge AI,Christian Steger,TPDNet: A Tiny Pupil Detection Neural Network for Embedded Machine Learning Processor Arm Ethos-U55 (2024)
 Olga Saukh, Graz University of Technology,Austria,,embedded intelligencemachine learningdeep learningsensingedge AI,☐,,,,6.0,,,YES,YES,,,
 Rajesh Balan,Singapore Management University,Singapore,,"GPS, Software",☐,,,,6.0,,rajesh@smu.edu.sg,YES,YES,,,
@@ -473,11 +473,11 @@ Mingzhe Chen,North Carolina State University,,,Complex-Valued Neural-Network-Bas
 ,Beijing University of Posts and Telecommunications,China,,,,,,,,https://openalex.org/A5100644814,,YES,YES,Localization,Ying Liu,DUST: Discrete Unit Sequence Transformer for Ultrawideband Non-Line-of-Sight Identification (2026)
 ,Istanbul Technical University,Türkiye,,,,,,,,https://openalex.org/A5121405520,,YES,YES,Localization,Ömer Faruk Bağdatlı,The performance comparison of RFID and UWB technologies in indoor positioning (2024)
 ,China University of Mining and Technology,China,,,,,,,,https://openalex.org/A5011102707,,YES,YES,Localization,Shiyin Li,Non-line-of-Sight Recognition Algorithm Based on Deep Learning (2023)
-,Universidade Federal de Uberlândia,Brazil,,,,,,,,https://ufu.br,,NO,NO,,,
-,East China University of Science and Technology,China,,,,,,,,https://www2.ecust.edu.cn/_t41/main.htm,,NO,NO,,,
-,University of Brawijaya,Indonesia,,,,,,,,http://www.ub.ac.id/,,NO,NO,,,
-,Czech Technical University in Prague,Czechia,,,,,,,,https://www.cvut.cz,,NO,NO,,,
-,University of Modena and Reggio Emilia,Italy,,,,,,,,https://www.unimore.it,,NO,NO,,,
+,Universidade Federal de Uberlândia,Brazil,,,,,,,,https://openalex.org/A5060145070,,YES,YES,Localization,Daniel Costa Ramos,Development of an Indoor Experimental Environment for Cooperative Navigation Using UWB-Based Positioning for Research and Education (2025)
+,East China University of Science and Technology,China,,,,,,,,https://openalex.org/A5101958224,,YES,YES,Localization,Biaokai Zhu,A surveillance cameras-based system for indoor localization (2023)
+,University of Brawijaya,Indonesia,,,,,,,,https://openalex.org/A5035116476,,YES,YES,Localization,Agung Setia Budi,BLE-Based Indoor Localization System for Parking Area using Fingerprinting Machine Learning (2026)
+,Czech Technical University in Prague,Czechia,,,,,,,,https://openalex.org/A5026679548,,YES,YES,Localization,Václav Navrátil,Utilization of Carrier-Frequency Offset Measurements in UWB TDoA Positioning with Receiving Tag (2023)
+,University of Modena and Reggio Emilia,Italy,,,,,,,,https://openalex.org/A5040483117,,YES,YES,Localization,Miguel Afonso Sellitto,Indoor Positioning Systems in Logistics: A Review (2024)
 ,Universidade Federal do Espírito Santo,Brazil,,,,,,,,https://www.ufes.br/,,NO,NO,,,
 ,Southern University of Science and Technology,China,,,,,,,,https://sustech.edu.cn,,NO,NO,,,
 ,Pontifícia Universidade Católica do Rio de Janeiro,Brazil,,,,,,,,https://www.puc-rio.br,,NO,NO,,,
