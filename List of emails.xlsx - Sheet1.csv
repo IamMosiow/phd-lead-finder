@@ -488,11 +488,11 @@ Mingzhe Chen,North Carolina State University,,,Complex-Valued Neural-Network-Bas
 ,Chung-Ang University,South Korea,,,,,,,,https://openalex.org/A5068778375,,YES,YES,Localization,JunSeong Kim,Empirical Approaches for Improving Inertial Pedestrian Navigation: Approximating Gravitational Acceleration and Digitizing Heading Change Angles (2023)
 ,SRM Institute of Science and Technology,India,,,,,,,,https://openalex.org/A5094189933,,YES,YES,Localization,G V Ebishdon,Indoor Navigation Using Ultra Wide Band (2023)
 ,Jeonbuk National University,South Korea,,,,,,,,https://openalex.org/A5082533389,,YES,YES,Localization,Jae Youn Hwang,SoN: Selective Optimal Network for smartphone-based indoor localization in real-time (2025)
-,Universidade Tecnológica Federal do Paraná,Brazil,,,,,,,,https://www.utfpr.edu.br/,,NO,NO,,,
-,University of Novi Sad,Serbia,,,,,,,,https://www.uns.ac.rs,,NO,NO,,,
-,Otto-von-Guericke-Universität Magdeburg,Germany,,,,,,,,https://www.ovgu.de,,NO,NO,,,
-,University of Kent,United Kingdom,,,,,,,,https://www.kent.ac.uk,,NO,NO,,,
-,Mendel University in Brno,Czechia,,,,,,,,https://mendelu.cz,,NO,NO,,,
+,Universidade Tecnológica Federal do Paraná,Brazil,,,,,,,,https://openalex.org/A5067391848,,YES,YES,Localization,Richard Demo Souza,AoA and RSSI-Based BLE Indoor Positioning System With Kalman Filter and Data Fusion (2025)
+,University of Novi Sad,Serbia,,,,,,,,https://openalex.org/A5035227760,,YES,YES,Wireless Sensing,Dejan Vukobratović,System-Level Comparison of Multimodal and In-Band mmWave Sensing for Beam Prediction in 6G ISAC (2026)
+,Otto-von-Guericke-Universität Magdeburg,Germany,,,,,,,,https://openalex.org/A5063919113,,YES,YES,Wireless Sensing,Jesús Rodríguez‐Baño,Identification and validation of clinical phenotypes in Staphylococcus aureus bloodstream infection and their association with mortality (FEN-AUREUS study) (2025)
+,University of Kent,United Kingdom,,,,,,,,https://openalex.org/A5106408684,,YES,YES,Localization,Jiangzhou Wang,Augmenting Channel Simulator and Semi-Supervised Learning for Efficient Indoor Positioning (2024)
+,Mendel University in Brno,Czechia,,,,,,,,https://openalex.org/A5056354149,,YES,YES,Wireless Sensing,Jan Banout,Multi-sensor integration and cloud-native AI for climate-smart agricultural monitoring: A systems framework (2026)
 ,Ewha Womans University,South Korea,,,,,,,,https://www.ewha.ac.kr/,,NO,NO,,,
 ,Universidade de São Paulo,Brazil,,,,,,,,https://www5.usp.br,,NO,NO,,,
 ,Huazhong University of Science and Technology,China,,,,,,,,http://english.hust.edu.cn/,,NO,NO,,,
