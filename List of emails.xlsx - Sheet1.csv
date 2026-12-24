@@ -493,11 +493,11 @@ Mingzhe Chen,North Carolina State University,,,Complex-Valued Neural-Network-Bas
 ,Otto-von-Guericke-Universität Magdeburg,Germany,,,,,,,,https://openalex.org/A5063919113,,YES,YES,Wireless Sensing,Jesús Rodríguez‐Baño,Identification and validation of clinical phenotypes in Staphylococcus aureus bloodstream infection and their association with mortality (FEN-AUREUS study) (2025)
 ,University of Kent,United Kingdom,,,,,,,,https://openalex.org/A5106408684,,YES,YES,Localization,Jiangzhou Wang,Augmenting Channel Simulator and Semi-Supervised Learning for Efficient Indoor Positioning (2024)
 ,Mendel University in Brno,Czechia,,,,,,,,https://openalex.org/A5056354149,,YES,YES,Wireless Sensing,Jan Banout,Multi-sensor integration and cloud-native AI for climate-smart agricultural monitoring: A systems framework (2026)
-,Ewha Womans University,South Korea,,,,,,,,https://www.ewha.ac.kr/,,NO,NO,,,
-,Universidade de São Paulo,Brazil,,,,,,,,https://www5.usp.br,,NO,NO,,,
-,Huazhong University of Science and Technology,China,,,,,,,,http://english.hust.edu.cn/,,NO,NO,,,
-,University of Science and Technology of China,China,,,,,,,,https://ustc.edu.cn,,NO,NO,,,
-,University of Lisbon,Portugal,,,,,,,,https://www.ulisboa.pt,,NO,NO,,,
+,Ewha Womans University,South Korea,,,,,,,,https://openalex.org/A5006920003,,YES,YES,Localization,HyungJune Lee,eXLoc: Understanding Deep Learning-driven Indoor Localization with eXplainable AI (2024)
+,Universidade de São Paulo,Brazil,,,,,,,,https://openalex.org/A5054057712,,YES,YES,Localization,Domingos Alves,Improving Hospital Experience through Indoor Localization Implementation (2025)
+,Huazhong University of Science and Technology,China,,,,,,,,https://openalex.org/A5015681327,,YES,YES,Localization,George Q. Huang,TransAoA: Transformer-Based Angle of Arrival Estimation for BLE Indoor Localization (2025)
+,University of Science and Technology of China,China,,,,,,,,https://openalex.org/A5015681327,,YES,YES,Localization,George Q. Huang,TransAoA: Transformer-Based Angle of Arrival Estimation for BLE Indoor Localization (2025)
+,University of Lisbon,Portugal,,,,,,,,https://openalex.org/A5078350840,,YES,YES,Localization,M. Fátima Domingues,Indoor Localization Using Fiber Bragg Grating-Based Accelerometers for Smart Healthcare (2023)
 ,University of Electronic Science and Technology of China,China,,,,,,,,https://www.uestc.edu.cn,,NO,NO,,,
 ,Korea Advanced Institute of Science and Technology,South Korea,,,,,,,,https://www.kaist.ac.kr,,NO,NO,,,
 ,Hong Kong University of Science and Technology,Hong Kong,,,,,,,,https://hkust.edu.hk,,NO,NO,,,
