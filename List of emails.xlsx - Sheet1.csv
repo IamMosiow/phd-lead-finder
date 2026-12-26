@@ -503,11 +503,11 @@ Mingzhe Chen,North Carolina State University,,,Complex-Valued Neural-Network-Bas
 ,Hong Kong University of Science and Technology,Hong Kong,,,,,,,,https://openalex.org/A5079052203,,YES,YES,Localization,Khaled B. Letaief,NM-LUD: A NLOS Mitigation Method with Low-cost UWB Devices for Indoor Positioning (2023)
 ,University of Science and Technology Beijing,China,,,,,,,,https://openalex.org/A5015681327,,YES,YES,Localization,George Q. Huang,TransAoA: Transformer-Based Angle of Arrival Estimation for BLE Indoor Localization (2025)
 ,University of Maribor,Slovenia,,,,,,,,https://openalex.org/A5014072469,,YES,YES,Localization,Peter Vrbančič,Optimizacija delovanja UWB algoritma za iskanje prve poti na namenskem DSP-ju (2025)
-,Nanjing University of Aeronautics and Astronautics,China,,,,,,,,https://www.nuaa.edu.cn,,NO,NO,,,
-,Universidad de Valladolid,Spain,,,,,,,,https://www.uva.es,,NO,NO,,,
-,Nanjing University of Science and Technology,China,,,,,,,,https://www.njust.edu.cn,,NO,NO,,,
-,Beijing University of Posts and Telecommunications,China,,,,,,,,https://www.bupt.edu.cn,,NO,NO,,,
-,Universidad de Las Palmas de Gran Canaria,Spain,,,,,,,,https://www.ulpgc.es,,NO,NO,,,
+,Nanjing University of Aeronautics and Astronautics,China,,,,,,,,https://openalex.org/A5104260041,,YES,YES,Localization,Yunqi Li,The reliability and robustness of applying different indoor navigation approaches in robots and UAVs (2024)
+,Universidad de Valladolid,Spain,,,,,,,,https://openalex.org/A5043394187,,YES,YES,Localization,Diego R. Llanos,"Versatile, Low-cost Indoor Positioning Combining Bluetooth and Ultra Wideband Technologies (2024)"
+,Nanjing University of Science and Technology,China,,,,,,,,https://openalex.org/A5070719868,,YES,YES,Localization,Guangjie Han,A Fingerprint Database Generation Method for RIS-Assisted Indoor Positioning (2026)
+,Beijing University of Posts and Telecommunications,China,,,,,,,,https://openalex.org/A5100644814,,YES,YES,Localization,Ying Liu,DUST: Discrete Unit Sequence Transformer for Ultrawideband Non-Line-of-Sight Identification (2026)
+,Universidad de Las Palmas de Gran Canaria,Spain,,,,,,,,https://openalex.org/A5012820160,,YES,YES,Localization,Carlos M. Travieso,"Digital Driving Twins for Scaled ADAS Algorithm Development: A Systematic Review and Design Proposal for Co-Simulation Architectures, Indoor Localization Methods, and Ground Truth Strategies (2026)"
 ,University of Latvia,Latvia,,,,,,,,https://www.lu.lv,,NO,NO,,,
 ,China University of Mining and Technology,China,,,,,,,,https://www.cumt.edu.cn,,NO,NO,,,
 ,Pontificia Universidad Javeriana,Colombia,,,,,,,,https://www.javeriana.edu.co/,,NO,NO,,,
