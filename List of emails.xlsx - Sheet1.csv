@@ -2,7 +2,7 @@ Professor,University,Country,Ranking,Subject,Email?,Responed?,Fund,Dead line,Pri
 Davide Dardari,University of Bologna,Italy,,Wireless communication and localization,☑,N,P ~1700,,6.0,https://openalex.org/A5043546527,,YES,YES,FPGA & Edge AI,Pietro Manzoni,An evaluation methodology to determine the actual limitations of a TinyML-based solution (2023)
 Carlo Alberto Boano,Graz University of Technology,Austria,,"IoT, Wireless Sensor Networks",☑,Y!,??,,7.0,https://openalex.org/A5048811541,carloalberto.boano@gmail.com,YES,YES,FPGA & Edge AI,Christian Steger,TPDNet: A Tiny Pupil Detection Neural Network for Embedded Machine Learning Processor Arm Ethos-U55 (2024)
 Ismail Guvenc,North Carolina State University,The US,,"5G, Localization",☐,,,,5.0,https://openalex.org/A5100624451,,YES,YES,FPGA & Edge AI,Xipeng Shen,Space-Efficient TREC for Enabling Deep Learning on Microcontrollers (2023)
-,Radbound University,NL,,"Neuroscience, AI and Medicine Exploring Neural Mechanisms of Movement",☑,Y,"€ 3,059 - € 3,881",2025-10-15 00:00:00,7.0,,,YES,YES,,,
+,Radbound University,NL,,"Neuroscience, AI and Medicine Exploring Neural Mechanisms of Movement",☑,Y,"€ 3,059 - € 3,881",2025-10-15,7.0,,,YES,YES,,,
 Klaus Witrisal, Graz University of Technology,Austria,,Wireless CommunicationsSignal ProcessingChannel ModelingRadio Localization and Sensing,☐,,3000,,6.0,https://openalex.org/A5048811541,,YES,YES,FPGA & Edge AI,Christian Steger,TPDNet: A Tiny Pupil Detection Neural Network for Embedded Machine Learning Processor Arm Ethos-U55 (2024)
 Olga Saukh, Graz University of Technology,Austria,,embedded intelligencemachine learningdeep learningsensingedge AI,☐,,,,6.0,,,YES,YES,,,
 Rajesh Balan,Singapore Management University,Singapore,,"GPS, Software",☐,,,,6.0,,rajesh@smu.edu.sg,YES,YES,,,
@@ -508,11 +508,11 @@ Mingzhe Chen,North Carolina State University,,,Complex-Valued Neural-Network-Bas
 ,Nanjing University of Science and Technology,China,,,,,,,,https://openalex.org/A5070719868,,YES,YES,Localization,Guangjie Han,A Fingerprint Database Generation Method for RIS-Assisted Indoor Positioning (2026)
 ,Beijing University of Posts and Telecommunications,China,,,,,,,,https://openalex.org/A5100644814,,YES,YES,Localization,Ying Liu,DUST: Discrete Unit Sequence Transformer for Ultrawideband Non-Line-of-Sight Identification (2026)
 ,Universidad de Las Palmas de Gran Canaria,Spain,,,,,,,,https://openalex.org/A5012820160,,YES,YES,Localization,Carlos M. Travieso,"Digital Driving Twins for Scaled ADAS Algorithm Development: A Systematic Review and Design Proposal for Co-Simulation Architectures, Indoor Localization Methods, and Ground Truth Strategies (2026)"
-,University of Latvia,Latvia,,,,,,,,https://www.lu.lv,,NO,NO,,,
-,China University of Mining and Technology,China,,,,,,,,https://www.cumt.edu.cn,,NO,NO,,,
-,Pontificia Universidad Javeriana,Colombia,,,,,,,,https://www.javeriana.edu.co/,,NO,NO,,,
-,East China University of Science and Technology,China,,,,,,,,https://www2.ecust.edu.cn/_t41/main.htm,,NO,NO,,,
-,University of Modena and Reggio Emilia,Italy,,,,,,,,https://www.unimore.it,,NO,NO,,,
+,University of Latvia,Latvia,,,,,,,,https://openalex.org/A5027297183,,YES,YES,Localization,Pēteris Paikens,An experimental study: RF Fingerprinting of Bluetooth devices (2024)
+,China University of Mining and Technology,China,,,,,,,,https://openalex.org/A5011102707,,YES,YES,Localization,Shiyin Li,Non-line-of-Sight Recognition Algorithm Based on Deep Learning (2023)
+,Pontificia Universidad Javeriana,Colombia,,,,,,,,https://openalex.org/A5007016635,,YES,YES,Localization,Diego Avellaneda,Machine learning techniques for indoor localization on edge devices (2024)
+,East China University of Science and Technology,China,,,,,,,,https://openalex.org/A5101958224,,YES,YES,Localization,Biaokai Zhu,A surveillance cameras-based system for indoor localization (2023)
+,University of Modena and Reggio Emilia,Italy,,,,,,,,https://openalex.org/A5040483117,,YES,YES,Localization,Miguel Afonso Sellitto,Indoor Positioning Systems in Logistics: A Review (2024)
 ,Brno University of Technology,Czechia,,,,,,,,https://www.vut.cz,,NO,NO,,,
 ,Southern University of Science and Technology,China,,,,,,,,https://sustech.edu.cn,,NO,NO,,,
 ,Universidad de Los Andes,Colombia,,,,,,,,https://www.uniandes.edu.co/,,NO,NO,,,
